@@ -1,5 +1,5 @@
-Welcome to the EfarmerMarket wiki!
-<br>page 1
+# Welcome to the EfarmerMarket wiki!
+<br> Home page
 
 
 [About](https://github.com/vijay-arivazhagan-kumar/EfarmerMarket/wiki/About)
